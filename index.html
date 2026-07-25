@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakeway Plumbing Company — Licensed Plumber Lake Travis TX</title>
+<meta name="description" content="Lakeway Plumbing Company. Family-owned plumber serving Lakeway, Bee Cave, Westlake, Spicewood, and West Austin. Licensed Master Plumber M-40269. Call (512) 800-8025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- LocalBusiness schema for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Lakeway Plumbing Company",
+  "image": "https://lakewayplumbingcompany.com/logo.jpg",
+  "@id": "https://lakewayplumbingcompany.com",
+  "url": "https://lakewayplumbingcompany.com",
+  "telephone": "+1-512-800-8025",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15701 La Hacienda",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78734",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Lakeway, TX",
+    "Bee Cave, TX",
+    "Westlake, TX",
+    "Spicewood, TX",
+    "Leander, TX",
+    "West Austin, TX"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Erick Kuehn"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#0e2422;
+    --lake:#173f3c;
+    --lake-mid:#2c6a61;
+    --lake-soft:#3f7f74;
+    --brass:#c68a4b;
+    --brass-light:#e3ac74;
+    --sand:#f4efe3;
+    --sand-dim:#e8e0cf;
+    --mist:#aac6bd;
+    --ink-on-sand:#1c2926;
+
+    --font-display:'Big Shoulders Display', sans-serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'IBM Plex Mono', monospace;
+
+    --maxw:1160px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    background:var(--sand);
+    color:var(--ink-on-sand);
+    line-height:1.5;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;}
+  :focus-visible{outline:3px solid var(--brass-light);outline-offset:3px;}
+
+  h1,h2,h3{
+    font-family:var(--font-display);
+    font-weight:800;
+    letter-spacing:0.01em;
+    margin:0;
+    text-transform:uppercase;
+  }
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    font-weight:500;
+  }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(15,36,34,0.92);
+    backdrop-filter:blur(6px);
+    transition:box-shadow .25s ease;
+  }
+  header.scrolled{box-shadow:0 6px 24px rgba(0,0,0,0.25);}
+  nav.wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-top:16px;
+    padding-bottom:16px;
+    color:var(--sand);
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:1.15rem;
+    letter-spacing:0.02em;
+    text-decoration:none;
+    color:var(--sand);
+    text-transform:uppercase;
+  }
+  .brand .mark{
+    width:30px;height:30px;
+    flex:0 0 auto;
+  }
+  .nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    margin:0;padding:0;
+    font-size:0.92rem;
+    font-weight:500;
+  }
+  .nav-links a{text-decoration:none;opacity:0.85;}
+  .nav-links a:hover{opacity:1;}
+  .nav-cta{
+    display:flex;align-items:center;gap:16px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--font-mono);
+    font-size:0.78rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:500;
+    padding:12px 20px;
+    border-radius:2px;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:transform .15s ease, background .15s ease, color .15s ease;
+    cursor:pointer;
+  }
+  .btn-brass{
+    background:var(--brass);
+    color:var(--ink);
+  }
+  .btn-brass:hover{background:var(--brass-light);transform:translateY(-1px);}
+  .btn-outline{
+    border-color:rgba(244,239,227,0.4);
+    color:var(--sand);
+  }
+  .btn-outline:hover{border-color:var(--sand);}
+  .nav-toggle{display:none;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse at 20% -10%, rgba(63,127,116,0.55), transparent 55%),
+      linear-gradient(180deg, var(--ink) 0%, var(--lake) 70%, var(--lake-mid) 100%);
+    color:var(--sand);
+    padding:96px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:48px;
+    align-items:center;
+    padding-bottom:60px;
+  }
+  .hero .eyebrow{color:var(--brass-light);margin-bottom:18px;display:block;}
+  .hero h1{
+    font-size:clamp(2.6rem, 5.4vw, 4.4rem);
+    line-height:0.98;
+    color:var(--sand);
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--brass-light);
+  }
+  .hero p.lede{
+    font-size:1.08rem;
+    color:var(--mist);
+    max-width:46ch;
+    margin:22px 0 32px;
+  }
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+
+  .hero-stats{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:rgba(244,239,227,0.14);
+    border:1px solid rgba(244,239,227,0.14);
+    border-radius:3px;
+    overflow:hidden;
+  }
+  .hero-stats div{
+    background:rgba(15,36,34,0.55);
+    padding:22px 20px;
+  }
+  .hero-stats .num{
+    font-family:var(--font-display);
+    font-size:2.1rem;
+    font-weight:800;
+    color:var(--brass-light);
+    line-height:1;
+  }
+  .hero-stats .label{
+    font-family:var(--font-mono);
+    font-size:0.7rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--mist);
+    margin-top:8px;
+  }
+
+  /* horizon / pipe line signature */
+  .horizon{
+    width:100%;
+    height:64px;
+    display:block;
+  }
+
+  .riser-rail{
+    position:relative;
+    padding-left:34px;
+  }
+  .riser-rail::before{
+    content:"";
+    position:absolute;
+    left:6px;
+    top:6px;
+    bottom:6px;
+    width:2px;
+    background:linear-gradient(var(--brass), var(--brass) 60%, transparent);
+    opacity:0.55;
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:88px 0;}
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:24px;
+    margin-bottom:44px;
+    flex-wrap:wrap;
+  }
+  .section-head .eyebrow{color:var(--lake-mid);margin-bottom:10px;display:block;}
+  .section-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);color:var(--ink);}
+  .section-head p{max-width:44ch;color:#4b5a56;margin:0;font-size:0.98rem;}
+
+  .dark{
+    background:var(--lake);
+    color:var(--sand);
+  }
+  .dark .section-head h2{color:var(--sand);}
+  .dark .section-head .eyebrow{color:var(--brass-light);}
+  .dark .section-head p{color:var(--mist);}
+
+  /* ---------- SERVICES ---------- */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--sand-dim);
+    border:1px solid var(--sand-dim);
+  }
+  .service-card{
+    background:var(--sand);
+    padding:32px 28px;
+    transition:background .2s ease;
+  }
+  .service-card:hover{background:#fffdf8;}
+  .service-card .idx{
+    font-family:var(--font-mono);
+    font-size:0.75rem;
+    color:var(--brass);
+    letter-spacing:0.08em;
+  }
+  .service-card svg{width:30px;height:30px;margin:16px 0 18px;color:var(--lake-mid);}
+  .service-card h3{
+    font-size:1.15rem;
+    text-transform:none;
+    letter-spacing:0;
+    font-weight:700;
+    margin-bottom:8px;
+    color:var(--ink);
+  }
+  .service-card p{
+    font-size:0.92rem;
+    color:#54615d;
+    margin:0;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:56px;
+    align-items:center;
+  }
+  .about-photo{
+    aspect-ratio:4/5;
+    border-radius:3px;
+    background:
+      linear-gradient(160deg, var(--lake-soft), var(--lake) 70%);
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .about-photo .plate{
+    position:absolute;
+    left:20px;bottom:20px;right:20px;
+    background:rgba(15,36,34,0.72);
+    border:1px solid rgba(230,180,120,0.35);
+    padding:14px 16px;
+    border-radius:2px;
+    font-family:var(--font-mono);
+    font-size:0.72rem;
+    color:var(--brass-light);
+    letter-spacing:0.05em;
+  }
+  .about h2{color:var(--ink);font-size:clamp(1.9rem,3.2vw,2.5rem);margin-bottom:20px;}
+  .about p{color:#3f4b47;margin:0 0 16px;max-width:56ch;}
+  .about .sign{
+    font-family:var(--font-display);
+    font-size:1.3rem;
+    color:var(--lake);
+    margin-top:26px;
+    font-weight:700;
+    text-transform:none;
+  }
+  .about .sign span{
+    display:block;
+    font-family:var(--font-mono);
+    font-size:0.7rem;
+    color:#6b7975;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    margin-top:4px;
+    font-weight:500;
+  }
+
+  /* ---------- SERVICE AREA ---------- */
+  .area-list{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px 28px;
+    margin-top:8px;
+  }
+  .area-item{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    padding:14px 0;
+    border-bottom:1px solid rgba(244,239,227,0.15);
+    font-family:var(--font-mono);
+    font-size:0.95rem;
+    letter-spacing:0.02em;
+  }
+  .area-item .tag{
+    color:var(--brass-light);
+    font-size:0.72rem;
+  }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .quote-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+  }
+  .quote-card{
+    background:var(--sand);
+    border:1px solid var(--sand-dim);
+    border-left:3px solid var(--brass);
+    padding:28px 26px;
+    border-radius:2px;
+  }
+  .quote-card p{
+    font-size:0.98rem;
+    color:#33403c;
+    margin:0 0 18px;
+  }
+  .quote-card .who{
+    font-family:var(--font-mono);
+    font-size:0.75rem;
+    color:var(--lake-mid);
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+  }
+
+  /* ---------- CTA / CONTACT ---------- */
+  .contact{
+    background:
+      radial-gradient(ellipse at 80% 0%, rgba(198,138,75,0.18), transparent 55%),
+      var(--ink);
+    color:var(--sand);
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:56px;
+  }
+  .contact h2{font-size:clamp(2rem,3.6vw,2.8rem);color:var(--sand);max-width:14ch;}
+  .contact p.lede{color:var(--mist);max-width:44ch;margin:18px 0 30px;}
+  .contact-card{
+    background:rgba(244,239,227,0.06);
+    border:1px solid rgba(244,239,227,0.14);
+    border-radius:3px;
+    padding:32px;
+  }
+  .contact-card .row{
+    display:flex;
+    justify-content:space-between;
+    padding:14px 0;
+    border-bottom:1px solid rgba(244,239,227,0.12);
+    font-size:0.95rem;
+  }
+  .contact-card .row:last-child{border-bottom:none;}
+  .contact-card .row .k{
+    font-family:var(--font-mono);
+    font-size:0.72rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--mist);
+  }
+  .contact-card .row .v{color:var(--sand);font-weight:600;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--ink);
+    color:var(--mist);
+    padding:28px 0;
+    border-top:1px solid rgba(244,239,227,0.1);
+    font-family:var(--font-mono);
+    font-size:0.75rem;
+    letter-spacing:0.03em;
+  }
+  footer .wrap{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+
+  /* ---------- REVEAL ---------- */
+  .reveal{
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width:920px){
+    .hero-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:1fr 1fr;}
+    .quote-row{grid-template-columns:1fr;}
+    .area-list{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:680px){
+    .nav-links{display:none;}
+    .services-grid{grid-template-columns:1fr;}
+    .area-list{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:1fr;}
+    .btn-outline.call-mobile{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="#top" class="brand">
+      <svg class="mark" viewBox="0 0 32 32" fill="none">
+        <path d="M6 20c0-7 5-11 5-11s5 4 5 11a5 5 0 0 1-10 0Z" stroke="#e3ac74" stroke-width="1.6"/>
+        <path d="M18 9h5a3 3 0 0 1 3 3v3" stroke="#e3ac74" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="26" cy="18" r="2" stroke="#e3ac74" stroke-width="1.6"/>
+      </svg>
+      Lakeway Plumbing Co.
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#areas">Areas We Serve</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:5128008025" class="btn btn-outline call-mobile">(512) 800-8025</a>
+      <a href="#contact" class="btn btn-brass">Get a Quote</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding-top:0;">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Family-Owned &middot; Lake Travis Area &middot; Est. 2000s</span>
+        <h1>Twenty years<br>keeping the water<br><em>where it belongs.</em></h1>
+        <p class="lede">Erick Kuehn and the Lakeway Plumbing crew handle everything from a leaky fixture to a full remodel &mdash; for homeowners and businesses across Lakeway, Bee Cave, Westlake, and Spicewood.</p>
+        <div class="hero-actions">
+          <a href="tel:5128008025" class="btn btn-brass">Call (512) 800-8025</a>
+          <a href="#services" class="btn btn-outline">See Our Services</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="num">20+</div>
+          <div class="label">Years in Business</div>
+        </div>
+        <div>
+          <div class="num">M-40269</div>
+          <div class="label">Responsible Master Plumber</div>
+        </div>
+        <div>
+          <div class="num">5</div>
+          <div class="label">Communities Served</div>
+        </div>
+        <div>
+          <div class="num">100%</div>
+          <div class="label">Family Owned & Operated</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- horizon line: doubles as lake horizon + pipe run -->
+    <svg class="horizon" viewBox="0 0 1160 64" preserveAspectRatio="none">
+      <path d="M0 40 C 180 10, 380 55, 560 30 S 940 8, 1160 34" stroke="#c68a4b" stroke-width="2" fill="none" opacity="0.9"/>
+      <circle cx="180" cy="18" r="3.5" fill="#e3ac74"/>
+      <circle cx="560" cy="30" r="3.5" fill="#e3ac74"/>
+      <circle cx="940" cy="12" r="3.5" fill="#e3ac74"/>
+    </svg>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">What We Do</span>
+          <h2>Built for everything<br>the house throws at us.</h2>
+        </div>
+        <p>Licensed residential &amp; commercial work, from a five-minute fix to a full repipe.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="idx">01</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3v6a6 6 0 0 0 12 0V3M9 21h6M12 15v6"/></svg>
+          <h3>Repairs &amp; Leak Detection</h3>
+          <p>Fast, honest diagnosis for drips, clogs, and leaks before they become bigger problems.</p>
+        </div>
+        <div class="service-card">
+          <div class="idx">02</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 8h4M10 12h4"/></svg>
+          <h3>Water Heaters</h3>
+          <p>Tank and tankless installation, repair, and replacement &mdash; sized right the first time.</p>
+        </div>
+        <div class="service-card">
+          <div class="idx">03</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M8 6l-4 6 4 6M16 6l4 6-4 6"/></svg>
+          <h3>Repiping &amp; Sewer Lines</h3>
+          <p>Repipes, sewer camera inspections, and drain cleaning for older or slow-running lines.</p>
+        </div>
+        <div class="service-card">
+          <div class="idx">04</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V9l7-6 7 6v12M9 21v-6h6v6"/></svg>
+          <h3>Kitchen, Bath &amp; Outdoor Remodels</h3>
+          <p>Full plumbing for renovations &mdash; including indoor/outdoor kitchens and showers.</p>
+        </div>
+        <div class="service-card">
+          <div class="idx">05</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h12"/></svg>
+          <h3>Commercial &amp; Restaurant Plumbing</h3>
+          <p>Bar and restaurant fixtures, beverage &amp; carbonation systems, preventative maintenance.</p>
+        </div>
+        <div class="service-card">
+          <div class="idx">06</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v6M12 21v-6M4.2 7.8l4.2 2.4M15.6 13.8l4.2 2.4M4.2 16.2l4.2-2.4M15.6 10.2l4.2-2.4"/></svg>
+          <h3>Water Filtration Systems</h3>
+          <p>Whole-home water filter and softener installation, sized to your household's needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:var(--sand-dim);">
+    <div class="wrap about-grid">
+      <div class="about-photo reveal">
+        <div class="plate">ERICK KUEHN &middot; RESPONSIBLE MASTER PLUMBER<br>LIC. M-40269 &middot; TEXAS</div>
+      </div>
+      <div class="about reveal">
+        <span class="eyebrow" style="color:var(--lake-mid);">Who We Are</span>
+        <h2>A local, family-run crew &mdash; not a call center.</h2>
+        <p>Lakeway Plumbing Company was built by Erick Kuehn, a Responsible Master Plumber with over twenty years of hands-on experience in plumbing and construction. What started as one plumber's reputation for honest work has grown into a trusted name across the Lake Travis area &mdash; still run the same way it started.</p>
+        <p>Erick's wife, Amie, helps keep the business running behind the scenes, and the crew treats every home the way they'd want their own treated: clear pricing up front, respectful of your space, and no job considered too small.</p>
+        <div class="sign">Erick &amp; Amie Kuehn
+          <span>Owners, Lakeway Plumbing Company</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section id="areas" class="dark">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Where We Work</span>
+          <h2>From the lake<br>to the hill country.</h2>
+        </div>
+        <p style="color:var(--mist);">Same crew, same standards, wherever the call comes from.</p>
+      </div>
+      <div class="riser-rail reveal">
+        <div class="area-list">
+          <div class="area-item"><span class="tag">01</span> Lakeway</div>
+          <div class="area-item"><span class="tag">02</span> Bee Cave</div>
+          <div class="area-item"><span class="tag">03</span> Westlake</div>
+          <div class="area-item"><span class="tag">04</span> Spicewood</div>
+          <div class="area-item"><span class="tag">05</span> Leander</div>
+          <div class="area-item"><span class="tag">06</span> West Austin</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Word Around the Lake</span>
+          <h2>What neighbors say.</h2>
+        </div>
+        <p>Illustrative review copy for this concept &mdash; final site would use your real, current reviews.</p>
+      </div>
+      <div class="quote-row reveal">
+        <div class="quote-card">
+          <p>"Showed up on time, explained everything before starting, and the price matched the quote exactly. Hard to find that these days."</p>
+          <div class="who">Homeowner &middot; Lakeway</div>
+        </div>
+        <div class="quote-card">
+          <p>"We've called them for three different issues over the years and it's always the same &mdash; fast, fair, and no upselling."</p>
+          <div class="who">Homeowner &middot; Bee Cave</div>
+        </div>
+        <div class="quote-card">
+          <p>"Handled our water heater replacement same day. Clean work, and they left the space spotless."</p>
+          <div class="who">Homeowner &middot; Westlake</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <span class="eyebrow" style="color:var(--brass-light);">Get In Touch</span>
+        <h2>Let's get it fixed &mdash; the right way, the first time.</h2>
+        <p class="lede">Call or send a message and we'll get back to you the same day.</p>
+        <div class="hero-actions">
+          <a href="tel:5128008025" class="btn btn-brass">Call (512) 800-8025</a>
+          <a href="mailto:biggiekuehn@gmail.com" class="btn btn-outline">Email Us</a>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="row"><span class="k">Office</span><span class="v">(512) 800-8025</span></div>
+        <div class="row"><span class="k">Cell</span><span class="v">(469) 835-4800</span></div>
+        <div class="row"><span class="k">Service Area</span><span class="v">Lakeway &amp; Lake Travis</span></div>
+        <div class="row"><span class="k">License</span><span class="v">M-40269</span></div>
+        <div class="row"><span class="k">Hours</span><span class="v">Mon&ndash;Sat, Evenings by Request</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Lakeway Plumbing Company &middot; Responsible Master Plumber M-40269</span>
+    <span>Concept homepage &mdash; design mockup only</span>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 8);
+  });
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReduced && 'IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.15});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
